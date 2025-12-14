@@ -1,0 +1,71 @@
+# Visual Studio / build outputs
+.vs/
+*.user
+*.suo
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Build directories
+bin/
+obj/
+build/
+Debug/
+Release/
+x64/Debug/
+x64/Release/
+
+# Compiled object files and libs
+*.obj
+*.o
+*.lib
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.idb
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Archives and packages
+*.zip
+*.7z
+*.rar
+
+# Temporary files
+*.tmp
+*~
+
+# Large texture/assets - skip from git (use Git LFS instead if you need to store them in the repo)
+textures/*.jpg
+textures/*.jpeg
+textures/*.png
+textures/*.tif
+textures/*.tiff
+
+# If you prefer to keep textures in repo, remove the above lines and use Git LFS:
+#   git lfs install
+#   git lfs track "textures/*.jpg"
+#   git add .gitattributes
+
+# Node/npm (if present)
+node_modules/
+
+# Ignore Visual Studio Code workspace files
+.vscode/
+
+# Ignore user-specific project files
+*.user.*
+
+# End of .gitignore
